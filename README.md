@@ -67,13 +67,8 @@ Confusion Matrix and Classification Report generated
 📊 Results
 Accuracy: 88.9%
 
-Confusion Matrix:
 
-lua
-Copy
-Edit
-[[4337  624]
- [ 486 4553]]
+
 Insights:
 
 Model performs equally well for both positive and negative reviews
