@@ -82,4 +82,6 @@ Slightly more false negatives than false positives
 
 Text preprocessing significantly improved accuracy
 
-output:
+Output:
+
+<img width="526" height="394" alt="Image" src="https://github.com/user-attachments/assets/f4f0d64e-7b85-4018-ab44-d9ba25e729ec" />
